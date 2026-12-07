@@ -30,7 +30,7 @@
 <a class="btn b-main" href="#test">Проверить себя за 30 секунд <span class="ar">→</span></a>
 <a class="btn b-ghost" href="#price">Курсы от 490 ₽</a>
 </div>
-<div class="hq"><a href="https://disk.yandex.ru/i/5VU1NX0PptQPSA" target="_blank" rel="noopener">🎁 <b>20 фраз в подарок</b><span>PDF, без регистрации</span></a><a href="marafon/">🏁 <b>Марафон «21 день»</b><span>без кальки, по 15 минут в день</span></a></div>
+<div class="hq"><a href="https://golovanov-english.ru/podarok/20-fraz.pdf" target="_blank" rel="noopener">🎁 <b>20 фраз в подарок</b><span>PDF, без регистрации</span></a><a href="marafon/">🏁 <b>Марафон «21 день»</b><span>без кальки, по 15 минут в день</span></a></div>
 <div class="facts"><span>15 лет преподаю</span><span>10 видеоуроков</span><span>Доступ навсегда</span></div>
 </div>
 <div class="stage" aria-hidden="true">
@@ -173,7 +173,7 @@
 <div class="gift rv">
 <img class="gimg" src="img/gift.webp" width="720" height="720" alt="20 фраз, которые выдают русского: PDF, 190 ₽ → 0 ₽" loading="lazy">
 <div><div class="gprice"><s>190 ₽</s><b>0 ₽</b></div><h2>20 фраз в подарок</h2><p>Короткий PDF с разбором самых частых калек. Скачайте и проверьте, сколько из них говорите вы.</p></div>
-<a class="btn b-main" href="https://disk.yandex.ru/i/5VU1NX0PptQPSA" target="_blank" rel="noopener">Скачать PDF <span class="ar">↓</span></a>
+<a class="btn b-main" href="https://golovanov-english.ru/podarok/20-fraz.pdf" target="_blank" rel="noopener">Скачать PDF <span class="ar">↓</span></a>
 </div></div></section>
 
 <section id="solo" style="padding-top:0"><div class="w">
@@ -239,7 +239,7 @@ function pick(b){
 function done(){
  const n=Q.length,m=ok===n?'Отлично! Эти 5 вы знаете. В курсе ещё 95 фраз, и многие ловят даже уверенных в себе.':ok>=3?'Неплохо, но '+(n-ok)+' из 5 выдали бы вас. В курсе 100 таких фраз с разбором и тренажёром.':'Не переживайте: так ошибается большинство. За 10 дней по 15 минут это уходит.';
  window.ymGoal&&ymGoal('test_done',{score:ok});
- qc.innerHTML='<div class="qtop"><span>Ваш результат</span>'+dots()+'</div><div class="res"><div class="sc">'+ok+'<span>/'+n+'</span></div><p>'+m+'</p><div class="cta"><a class="btn b-y" href="#price">Выбрать курс →</a><a class="btn b-ghost" href="https://disk.yandex.ru/i/5VU1NX0PptQPSA" target="_blank" rel="noopener"><s class="os">190 ₽</s> 0 ₽ · 20 фраз</a></div><button class="again">Пройти ещё раз</button></div>';
+ qc.innerHTML='<div class="qtop"><span>Ваш результат</span>'+dots()+'</div><div class="res"><div class="sc">'+ok+'<span>/'+n+'</span></div><p>'+m+'</p><div class="cta"><a class="btn b-y" href="#price">Выбрать курс →</a><a class="btn b-ghost" href="https://golovanov-english.ru/podarok/20-fraz.pdf" target="_blank" rel="noopener"><s class="os">190 ₽</s> 0 ₽ · 20 фраз</a></div><button class="again">Пройти ещё раз</button></div>';
  qc.querySelector('.again').onclick=()=>{i=0;ok=0;res=[];ask()};
 }
 ask();
