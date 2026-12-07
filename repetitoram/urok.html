@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>В кафе · Английский без занудства</title><style>
+:root{color-scheme:light;--ink:#171a26;--muted:#555b69;--paper:#f5f6f9;--line:#dce0e7;--yellow:#ffd43b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 Inter,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.18em}
+button,textarea{font:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #765300;outline-offset:3px}
+.wrap{width:min(1260px,100%);margin:auto;padding:0 28px}
+.brand{border-bottom:1px solid var(--line);background:#fff}
+.brand .wrap{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.id{display:flex;align-items:center;gap:11px;font-size:.95rem;font-weight:650}
+.badge{background:var(--yellow);padding:4px 8px;border-radius:6px;color:var(--ink);font-weight:850}
+.utility{font-size:.875rem;display:flex;gap:17px}
+.hero{background:var(--ink);color:#fff;padding:26px 0 30px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.04;letter-spacing:-.03em;margin:0 0 9px}
+.hero p{margin:0;color:#e3e5ee}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px;align-items:start;padding-top:25px;padding-bottom:38px}
+.layout.solo{display:block;max-width:1020px}
+.sidebar{position:sticky;top:18px}
+.sidebar nav{display:grid;gap:5px}
+.sidebar a{display:grid;grid-template-columns:25px 1fr;gap:7px;align-items:baseline;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:8px;font-size:.9rem}
+.sidebar a span:first-child{color:var(--muted);font-variant-numeric:tabular-nums}
+.sidebar a:hover{background:#e8eaf0}
+.sidebar a[aria-current="true"]{font-weight:700;background:var(--yellow)}
+.sidebar a[aria-current="true"] span{color:inherit}
+.lesson{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 22px;min-width:0}
+.lesson h2{max-width:28ch;font-size:clamp(1.55rem,3vw,2.17rem);line-height:1.13;margin:0 0 6px}
+.lesson h3,fieldset legend{font-size:1.14rem;margin:21px 0 7px;font-weight:750}
+.lesson h4{margin:11px 0 4px}
+.goal{margin:0;color:var(--muted)}
+.sidetext,.hint{color:var(--muted);margin:7px 0}
+ul,ol{padding-left:22px;margin:7px 0 12px}
+li{margin:2px 0}
+.phrases{width:100%;border-collapse:collapse;font-size:.98rem}
+.phrases td{vertical-align:top;padding:6px 9px;border-bottom:1px solid var(--line)}
+.phrases tr:nth-child(odd){background:var(--paper)}
+.phrases td:first-child{font-weight:600}
+audio{width:min(100%,480px);display:block;margin:9px 0 12px}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 11px;margin:9px 0}
+summary{cursor:pointer;font-weight:700}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.role p{margin:7px 0}
+.role ul,.role ol{font-size:.94rem}
+.transcript{padding-left:0;list-style:none}
+.transcript b{display:inline-block;min-width:1.6em}
+.check{max-width:900px;padding:24px 28px 44px}
+fieldset{margin:0 0 17px;border:1px solid var(--line);border-radius:10px;padding:10px 15px 15px;background:#fff}
+fieldset legend{margin:0;padding:0 5px}
+.question{padding:9px 0;border-bottom:1px solid var(--line)}
+.question:last-child{border-bottom:0}
+.question p{margin:1px 0 5px}
+label.option{display:flex;gap:8px;align-items:baseline;margin:3px 0;padding:4px;border-radius:5px}
+label.option:hover{background:var(--paper)}
+.question.incomplete{border:2px solid #a34a08;padding:8px;border-radius:8px}
+.source{margin:7px 0;padding:9px 10px;border-left:3px solid var(--yellow);background:var(--paper);white-space:pre-line}
+.action{border:0;border-radius:8px;background:var(--yellow);color:var(--ink);font-weight:750;padding:10px 16px;cursor:pointer}
+textarea{display:block;width:100%;max-width:680px;resize:vertical;min-height:90px;padding:12px;border:1px solid var(--muted);border-radius:8px}
+#score{font-weight:650;margin:10px 0 0}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:15px}.sidebar{position:static}.sidebar nav{display:flex;overflow:auto;padding-bottom:4px}.sidebar a{grid-template-columns:auto max-content;white-space:nowrap}.wrap{padding-inline:16px}}
+@media(max-width:600px){.brand .wrap{flex-wrap:wrap;padding-block:9px}.hero{padding-block:20px}.layout,.check{padding-top:15px}.lesson{padding:15px}.roles{grid-template-columns:1fr;gap:1px}.utility{font-size:.83rem}}
+@media print{body{background:#fff;font-size:11pt}.brand,.sidebar,.utility,audio,.action{display:none}.hero{padding:8px 0;color:#000;background:#fff}.hero p{color:#222}.layout{display:block;padding:0}.lesson{border:0;padding:0;break-before:page}.lesson:first-of-type{break-before:auto}.check{padding:0}.question{break-inside:avoid}}
+</style></head>
+<body><header class="brand"><div class="wrap"><div class="id"><span class="badge">EN</span>Английский без занудства</div><div class="utility"><a href="list-uchenika.pdf">Лист ученика</a></div></div></header>
+<section class="hero"><div class="wrap"><h1>В кафе</h1><p>Пробный урок · заказ еды · 55 минут</p></div></section>
+<main class="wrap layout solo"><article class="lesson" id="lesson-03">
+<h2 lang="en">What can I get you?</h2><p class="goal">Сделать заказ в кафе, уточнить детали, спросить цену и расплатиться.</p>
+<h3>Разминка</h3><ul><li>What&#x27;s your favourite café or fast food? What do you usually order?</li><li>Pizza or burgers? Tea or cola? Why?</li></ul>
+<h3>10 фраз для разговора</h3><table aria-label="Основные фразы урока" class="phrases"><tbody><tr><td lang="en">Can I have…, please? / I&#x27;d like…</td><td>Можно мне…? / Я бы хотел…</td></tr><tr><td lang="en">What do you recommend?</td><td>Что посоветуете?</td></tr><tr><td lang="en">Does it come with fries?</td><td>Это с картошкой?</td></tr><tr><td lang="en">A large / regular / small one, please.</td><td>Большой / средний / маленький, пожалуйста.</td></tr><tr><td lang="en">Anything else? / That&#x27;s all, thanks.</td><td>Что-нибудь ещё? / Это всё, спасибо.</td></tr><tr><td lang="en">Eat in or take away?</td><td>Здесь или с собой?</td></tr><tr><td lang="en">How much is it?</td><td>Сколько стоит?</td></tr><tr><td lang="en">Can I pay by card?</td><td>Можно картой?</td></tr><tr><td lang="en">Here you are.</td><td>Вот, пожалуйста.</td></tr><tr><td lang="en">Enjoy your meal!</td><td>Приятного аппетита!</td></tr></tbody></table><details><summary>Дополнительные фразы</summary><table aria-label="Дополнительные фразы" class="phrases"><tbody><tr><td lang="en">Could I get… without onions?</td><td>Можно… без лука?</td></tr><tr><td lang="en">I&#x27;ll have the same.</td><td>Мне то же самое.</td></tr><tr><td lang="en">Is it spicy?</td><td>Это острое?</td></tr></tbody></table></details>
+<h3>Аудирование</h3><audio aria-label="Диалог урока" controls preload="none" src="audio/lesson-03.mp3"></audio>
+<ol><li>What does he order?</li><li>What does the waitress recommend?</li><li>How much does he pay?</li></ol>
+<details><summary>Показать текст диалога</summary><ul class="transcript"><li lang="en"><b>B</b> Hi there! What can I get you?</li><li lang="en"><b>A</b> Hi! Can I have a chicken burger, please?</li><li lang="en"><b>B</b> Sure. Would you like fries with that? They’re two pounds extra.</li><li lang="en"><b>A</b> Yes, please. And a large cola.</li><li lang="en"><b>B</b> Anything else?</li><li lang="en"><b>A</b> What do you recommend for dessert?</li><li lang="en"><b>B</b> Our chocolate brownie is really good.</li><li lang="en"><b>A</b> OK, one brownie, please. That&#x27;s all, thanks.</li><li lang="en"><b>B</b> Eat in or take away?</li><li lang="en"><b>A</b> Eat in. How much is it?</li><li lang="en"><b>B</b> That&#x27;s seventeen pounds fifty.</li><li lang="en"><b>A</b> Can I pay by card?</li><li lang="en"><b>B</b> Of course. Here you are. Enjoy your meal!</li></ul></details>
+<h3>Роли</h3><p class="hint">Откройте разные карточки, сыграйте сцену и поменяйтесь ролями.</p>
+<div class="roles"><details class="role"><summary>Роль A</summary><p lang="en">You are a customer at The Corner Café.</p>
+<ul><li>You&#x27;re with your family: mum, dad, you and your brother</li><li>Mum: something without meat</li><li>Dad: something big, he&#x27;s hungry</li><li>You and your brother: your choice</li><li>Budget: £45 for everything</li></ul><h4>Задача</h4><ol><li>Order food and drinks for 4 people.</li><li>Ask about one dish.</li><li>Check the price and pay.</li></ol>
+<details><summary>Фразы-подсказки</summary><ul><li>Can I have…, please?</li><li>What do you recommend?</li><li>Does it come with fries?</li><li>How much is it?</li><li>Can I pay by card?</li></ul></details></details><details class="role"><summary>Роль B</summary><p lang="en">You are a waiter at The Corner Café.</p>
+<ul><li>Use the menu</li><li>Today there is NO fish &amp; chips</li><li>Brownies are on offer: 2 for £6</li><li>You can recommend anything you like</li></ul><h4>Задача</h4><ol><li>Greet the customer and take the order.</li><li>Say what&#x27;s not available today.</li><li>Tell them the total price.</li></ol>
+<details><summary>Фразы-подсказки</summary><ul><li>Hi there! What can I get you?</li><li>Sorry, we don&#x27;t have… today.</li><li>Anything else?</li><li>Eat in or take away?</li><li>That&#x27;s… pounds.</li></ul></details></details></div>
+<h3>The Corner Café · учебное меню</h3><table aria-label="The Corner Café · учебное меню" class="phrases"><tbody><tr><td lang="en">Chicken burger</td><td>£8</td></tr><tr><td lang="en">Fries</td><td>£2</td></tr><tr><td lang="en">Margherita pizza</td><td>£9</td></tr><tr><td lang="en">Veggie wrap</td><td>£6.50</td></tr><tr><td lang="en">Cheeseburger</td><td>£7.50</td></tr><tr><td lang="en">Fish and chips</td><td>£10.50</td></tr><tr><td lang="en">Cola or lemonade · regular / large</td><td>£2.50 / £3.50</td></tr><tr><td lang="en">Orange juice</td><td>£3</td></tr><tr><td lang="en">Caesar salad</td><td>£7</td></tr><tr><td lang="en">Chocolate brownie</td><td>£4 / 2 for £6</td></tr></tbody></table>
+<h3>Миссия · Family Lunch Challenge</h3><p>Пара учеников заказывает обед на семью из 4 человек по меню, бюджет £45. Один говорит с официантом (учитель), второй ведёт бюджет и подсказывает. На середине меняются. Учитель вставляет 2–3 поворота.</p><p>Все 4 члена семьи накормлены, бюджет не превышен, без русского языка с официантом.</p>
+<details><summary>Новые условия для следующего раунда</summary><ul><li>Sorry, the kitchen is out of burgers. Would you like pizza instead?</li><li>We only take cash today. (у вас £50 наличными)</li><li>Would you like to try our new dessert? It&#x27;s free today!</li><li>One of the customers asks for something without meat.</li></ul></details>
+<h3>После урока</h3><ul><li>Выбери обед до £15 по учебному меню и посчитай итоговую сумму.</li><li>Пришли голосовое, как ты заказываешь его у официанта: 3–4 фразы.</li></ul><p><b lang="en">I can order food and drinks and ask about the price.</b></p>
+</article></main>
+<script></script>
+</body></html>
